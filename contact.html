@@ -1,211 +1,177 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Contact — Haramaya University Model School</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
-  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us | Haramaya University Model School</title>
+  <meta name="description" content="Contact Haramaya University Model School on the Haramaya University campus, Oromia, Ethiopia — address, phone, email, office hours and an online message form.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://*.supabase.co; connect-src 'self' https://*.supabase.co wss://*.supabase.co; frame-src https://www.google.com https://maps.google.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#0b1a2c">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Haramaya University Model School">
+  <meta property="og:title" content="Contact Us | Haramaya University Model School">
+  <meta property="og:description" content="Contact Haramaya University Model School on the Haramaya University campus, Oromia, Ethiopia — address, phone, email, office hours and an online message form.">
+  <meta property="og:image" content="media/brand/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="media/brand/icon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="media/brand/icon-180.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://kuauxjiblcvmkzmpwwam.supabase.co" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&amp;family=Manrope:wght@400..800&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js"></script>
+  <script src="media/manifest.js" defer></script>
+  <script src="script.js" defer></script>
 </head>
-<body>
-
-  <!-- NAVBAR -->
-  <nav class="navbar">
-    <div class="nav-inner">
-      <a href="index.html" class="nav-brand">
-        <div class="nav-logo-wrap">
-          <img src="haramayalogo.jpg" alt="HUMS Logo" />
-        </div>
-        <div class="nav-brand-text">
-          <strong>Haramaya University</strong>
-          <span>Model School</span>
-        </div>
+<body data-page="contact">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Haramaya University Model School — Home">
+        <img data-logo src="media/brand/logo-mark.png" width="46" height="46" alt="">
+        <span class="brand-text"><strong>Haramaya University</strong><span>Model School</span></span>
       </a>
-      <ul class="nav-links">
+      <nav aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="academics.html">Academics</a></li>
+          <li><a href="staffs.html">Staff</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="btn nav-cta" href="contact.html">Get in touch</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu"><span class="label">Menu</span><span class="bars" aria-hidden="true"><span></span><span></span><span></span></span></button>
+    </div>
+  </header>
+  <div class="mobile-menu" id="mobile-menu" inert>
+    <nav aria-label="Mobile">
+      <ol>
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="academics.html">Academics</a></li>
-        <li><a href="staffs.html">Staffs</a></li>
+        <li><a href="staffs.html">Staff</a></li>
         <li><a href="news.html">News</a></li>
         <li><a href="contact.html">Contact</a></li>
-      </ul>
-      <button class="hamburger" aria-label="Toggle navigation">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </nav>
-
-  <!-- PAGE HERO -->
-  <div class="page-hero">
-    <h1>Contact Us</h1>
-    <p>We'd love to hear from you — reach out any time.</p>
-    <div class="breadcrumb">
-      <a href="index.html">Home</a>
-      <span>›</span>
-      <span>Contact</span>
+      </ol>
+    </nav>
+    <div class="mobile-menu-foot">
+      <a data-link="phone" href="tel:+2519138827932">+251 913 8827 932</a>
+      <a data-link="email" href="mailto:seyoumshega@gmail.com">seyoumshega@gmail.com</a>
     </div>
   </div>
-
-  <!-- CONTACT SECTION -->
+  <section class="page-hero page-hero--compact" aria-labelledby="page-title">
+    <div class="page-hero-media"><img src="media/queue-1280.webp" srcset="media/queue-640.webp 640w, media/queue-1280.webp 1280w, media/queue-1920.webp 1920w" sizes="100vw" width="1280" height="575" alt="Students lined up in the HUMS school yard" fetchpriority="high" decoding="async" data-fallback="queue.jpg"></div>
+    <div class="container">
+      <nav aria-label="Breadcrumb"><ol class="breadcrumb"><li><a href="index.html">Home</a></li><li aria-current="page">Contact</li></ol></nav>
+      <h1 id="page-title">Contact <em>us</em></h1>
+      <p>We’d love to hear from you — reach out any time.</p>
+    </div>
+  </section>
+  <main id="main">
   <section class="section">
-    <div class="container">
-      <div class="contact-grid">
-
-        <!-- LEFT: FORM -->
-        <div class="contact-form-wrap fade-in">
-          <h2>Send Us a Message</h2>
-          <p>Fill in the form below and our team will respond as soon as possible.</p>
-          <form id="contact-form" novalidate>
-            <div class="form-row">
-              <div class="form-group">
-                <label for="name">Full Name</label>
-                <input type="text" id="name" name="name" placeholder="e.g. Lemi Bekele" required />
-              </div>
-              <div class="form-group">
-                <label for="email">Email Address</label>
-                <input type="email" id="email" name="email" placeholder="you@example.com" required />
-              </div>
-            </div>
-            <div class="form-group">
-              <label for="subject">Subject</label>
-              <input type="text" id="subject" name="subject" placeholder="e.g. Enrolment Enquiry" required />
-            </div>
-            <div class="form-group">
-              <label for="message">Message</label>
-              <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
-            </div>
-            <button type="submit" class="btn btn-gold" style="width:100%;justify-content:center;font-size:1rem;padding:.9rem 2rem;">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
-              Send Message
-            </button>
-          </form>
+    <div class="container contact-grid">
+      <div>
+        <span class="eyebrow" data-reveal>Get in touch</span>
+        <h2 class="display" data-reveal>Our <em>information</em></h2>
+        <p class="lead mt-1" data-reveal style="margin-bottom:2rem">Visit us on campus or reach us through any of the channels below.</p>
+        <ul class="contact-list" data-reveal>
+          <li><span class="contact-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span><div><h3>Physical address</h3><p class="pre-line" data-field="contact_address">Haramaya University Campus,
+Haramaya, Oromia, Ethiopia</p></div></li>
+          <li><span class="contact-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><div><h3>Phone</h3><a data-link="phone" href="tel:+2519138827932">+251 913 8827 932</a></div></li>
+          <li><span class="contact-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></span><div><h3>Email</h3><a data-link="email" href="mailto:seyoumshega@gmail.com">seyoumshega@gmail.com</a></div></li>
+          <li><span class="contact-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span><div><h3>Office hours</h3><p class="pre-line" data-field="contact_hours">Monday – Friday: 8:00 AM – 5:00 PM
+Saturday: 8:00 AM – 1:00 PM</p></div></li>
+        </ul>
+        <div class="map-frame" data-reveal>
+          <button type="button" class="map-load" data-map-load data-map-src="https://www.google.com/maps?q=9.4114,42.0338&amp;z=15&amp;output=embed" style="border:0;width:100%">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <strong style="color:var(--ink)">Show the school on a map</strong>
+            <span style="font-size:.88rem">Loads Google Maps</span>
+          </button>
         </div>
+      </div>
 
-        <!-- RIGHT: INFO (dynamic) -->
-        <div class="contact-info-wrap fade-in">
-          <h2>Our Information</h2>
-          <p>Visit us on campus or reach us through any of the channels below.</p>
-
-          <div class="contact-detail">
-            <div class="contact-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            </div>
-            <div class="contact-detail-text">
-              <strong>Physical Address</strong>
-              <span data-field="contact_address"></span>
-            </div>
+      <div class="form-card" data-reveal>
+        <h2>Send us a message</h2>
+        <p>Fill in the form below and our team will respond as soon as possible.</p>
+        <form id="contact-form" class="form" novalidate>
+          <div class="form-row">
+            <div class="field"><label for="cf-name">Full name <span class="req" aria-hidden="true">*</span></label><input id="cf-name" name="name" type="text" autocomplete="name" maxlength="120" required aria-describedby="cf-name-err"><p class="field-error" id="cf-name-err"></p></div>
+            <div class="field"><label for="cf-email">Email address <span class="req" aria-hidden="true">*</span></label><input id="cf-email" name="email" type="email" autocomplete="email" maxlength="200" required aria-describedby="cf-email-err"><p class="field-error" id="cf-email-err"></p></div>
           </div>
-
-          <div class="contact-detail">
-            <div class="contact-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.85a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            </div>
-            <div class="contact-detail-text">
-              <strong>Phone</strong>
-              <span data-field="contact_phone"></span>
-            </div>
+          <div class="field"><label for="cf-subject">Subject <span class="req" aria-hidden="true">*</span></label><input id="cf-subject" name="subject" type="text" maxlength="200" required placeholder="e.g. Enrolment enquiry" aria-describedby="cf-subject-err"><p class="field-error" id="cf-subject-err"></p></div>
+          <div class="field"><label for="cf-message">Message <span class="req" aria-hidden="true">*</span></label><textarea id="cf-message" name="message" maxlength="5000" required aria-describedby="cf-message-err cf-message-hint"></textarea><p class="field-hint" id="cf-message-hint"><span>At least 10 characters.</span><span data-char-count>0 / 5000</span></p><p class="field-error" id="cf-message-err"></p></div>
+          <div class="hp-field" aria-hidden="true"><label for="cf-website">Leave this field empty</label><input id="cf-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+          <div class="form-status" data-form-status role="status" aria-live="polite" tabindex="-1"></div>
+          <div class="form-foot">
+            <small>Fields marked * are required. Your message is delivered securely to the school’s administrators, and your details are used only to reply to you.</small>
+            <button class="btn btn--gold" type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg> Send message</button>
           </div>
-
-          <div class="contact-detail">
-            <div class="contact-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            </div>
-            <div class="contact-detail-text">
-              <strong>Email</strong>
-              <span data-field="contact_email"></span>
-            </div>
-          </div>
-          <div class="contact-detail">
-            <div class="contact-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-            </div>
-            <div class="contact-detail-text">
-              <strong>Office Hours</strong>
-              <span>Monday – Friday: 8:00 AM – 5:00 PM<br />Saturday: 8:00 AM – 1:00 PM</span>
-            </div>
-          </div>
-
-          <!-- Map placeholder -->
-          <div class="map-placeholder">
-            <iframe
-              title="Haramaya University Model School Location"
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3951.0!2d42.0338!3d9.4114!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x162e6c5d8e9f4e5b%3A0x1234567890abcdef!2sHaramaya%20University!5e0!3m2!1sen!2set!4v1234567890"
-              allowfullscreen=""
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade">
-            </iframe>
-          </div>
-        </div>
-
+        </form>
       </div>
     </div>
   </section>
 
-  <!-- CTA STRIP -->
-  <section style="background:var(--navy);padding:3.5rem 0;text-align:center;">
-    <div class="container">
-      <h2 style="font-family:'Poppins',sans-serif;font-size:1.8rem;color:var(--white);font-weight:700;margin-bottom:.6rem;">Ready to Join Our Community?</h2>
-      <p style="color:rgba(255,255,255,.7);margin-bottom:1.75rem;font-size:1rem;">We welcome new students and families to be part of the HUMS journey.</p>
-      <a href="academics.html" class="btn btn-gold">Explore Our Programs</a>
+  <section class="cta-band" aria-labelledby="cta-h">
+    <div class="cta-band-media"><img src="media/kgstudents2-1280.webp" srcset="media/kgstudents2-640.webp 640w, media/kgstudents2-1280.webp 1280w, media/kgstudents2-1920.webp 1920w" sizes="100vw" width="1280" height="960" alt="" loading="lazy" decoding="async" data-fallback="kgstudents2.jpg"></div>
+    <div class="container" data-reveal>
+      <h2 id="cta-h">Ready to join our <em>community?</em></h2>
+      <p>We welcome new students and families to be part of the HUMS journey.</p>
+      <div class="cta-actions"><a class="btn btn--gold" href="academics.html">Explore our programs <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
     </div>
   </section>
-
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <div class="footer-brand">
-            <img src="haramayalogo.jpg" alt="HUMS Logo" class="footer-logo" />
-            <div class="footer-brand-text">
-              <strong>Haramaya University Model School</strong>
-            </div>
-          </div>
-          <p class="footer-about-text" data-field="footer_history"></p>
-        </div>
-        <div class="footer-col">
-          <h4>Quick Links</h4>
-          <ul class="footer-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About Us</a></li>
-            <li><a href="academics.html">Academics</a></li>
-            <li><a href="staffs.html">Our Staff</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>Resources</h4>
-          <ul class="footer-links">
-            <li><a href="news.html">News &amp; Events</a></li>
-            <li><a href="contact.html">Contact Us</a></li>
-            <li><a href="about.html#mission">Mission &amp; Vision</a></li>
-            <li><a href="academics.html#programs">Programs</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>Contact</h4>
-          <div class="footer-contact-item">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            <span data-field="contact_address"></span>
-          </div>
-          <div class="footer-contact-item">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.85a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            <span data-field="contact_phone"></span>
-          </div>
-          <div class="footer-contact-item">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            <span data-field="contact_email"></span>
-          </div>
-        </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div>
+        <a class="footer-brand" href="index.html">
+          <img data-logo src="media/brand/logo-mark.png" width="64" height="64" alt="" loading="lazy">
+          <strong>Haramaya University<br>Model School</strong>
+        </a>
+        <p class="footer-about" data-field="footer_history">A proud affiliate of Haramaya University, HUMS delivers quality education from Daycare through Grade 12 in Amharic, Oromiffa, and English, serving the university and surrounding community for many years.</p>
+      </div>
+      <div class="footer-col">
+        <h2>Explore</h2>
+        <ul class="footer-links">
+          <li><a href="about.html">About HUMS</a></li>
+          <li><a href="about.html#vision-mission">Vision &amp; Mission</a></li>
+          <li><a href="staffs.html">Our Staff</a></li>
+          <li><a href="news.html">News &amp; Events</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Academics</h2>
+        <ul class="footer-links">
+          <li><a href="academics.html#daycare">Daycare</a></li>
+          <li><a href="academics.html#kindergarten">Kindergarten</a></li>
+          <li><a href="academics.html#grades">Grades 1–12</a></li>
+          <li><a href="academics.html#languages">Languages of Instruction</a></li>
+          <li><a href="academics.html#enrolment">Enrolment</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Contact</h2>
+        <address class="footer-contact">
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span class="pre-line" data-field="contact_address">Haramaya University Campus,
+Haramaya, Oromia, Ethiopia</span></div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><a data-link="phone" href="tel:+2519138827932">+251 913 8827 932</a></div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg><a data-link="email" href="mailto:seyoumshega@gmail.com">seyoumshega@gmail.com</a></div>
+        </address>
       </div>
     </div>
-    <div class="footer-bottom">
-      <p>© <span id="copyright-year"></span> Haramaya University Model School. All rights reserved.</p>
+    <div class="container footer-bottom">
+      <p>© <span data-year>2026</span> Haramaya University Model School. All rights reserved.</p>
+      <p>An affiliate of Haramaya University · Haramaya, Oromia, Ethiopia</p>
     </div>
   </footer>
-
-  <script src="script.js"></script>
 </body>
 </html>

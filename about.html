@@ -1,209 +1,216 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About — Haramaya University Model School</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
-  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About HUMS — History, Vision &amp; Values | Haramaya University Model School</title>
+  <meta name="description" content="The history of Haramaya University Model School since 1955, its vision and mission, strategic focus areas and goals, values, and programs.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://*.supabase.co; connect-src 'self' https://*.supabase.co wss://*.supabase.co; frame-src https://www.google.com https://maps.google.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#0b1a2c">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Haramaya University Model School">
+  <meta property="og:title" content="About HUMS — History, Vision &amp; Values | Haramaya University Model School">
+  <meta property="og:description" content="The history of Haramaya University Model School since 1955, its vision and mission, strategic focus areas and goals, values, and programs.">
+  <meta property="og:image" content="media/brand/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="media/brand/icon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="media/brand/icon-180.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://kuauxjiblcvmkzmpwwam.supabase.co" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&amp;family=Manrope:wght@400..800&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js"></script>
+  <script src="media/manifest.js" defer></script>
+  <script src="script.js" defer></script>
 </head>
-<body>
-  <!-- NAVBAR -->
-  <nav class="navbar">
-    <div class="nav-inner">
-      <a href="index.html" class="nav-brand">
-        <div class="nav-logo-wrap">
-          <img src="haramayalogo.jpg" alt="HUMS Logo" />
-        </div>
-        <div class="nav-brand-text">
-          <strong>Haramaya University</strong>
-          <span>Model School</span>
-        </div>
+<body data-page="about">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Haramaya University Model School — Home">
+        <img data-logo src="media/brand/logo-mark.png" width="46" height="46" alt="">
+        <span class="brand-text"><strong>Haramaya University</strong><span>Model School</span></span>
       </a>
-      <ul class="nav-links">
+      <nav aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="academics.html">Academics</a></li>
+          <li><a href="staffs.html">Staff</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="btn nav-cta" href="contact.html">Get in touch</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu"><span class="label">Menu</span><span class="bars" aria-hidden="true"><span></span><span></span><span></span></span></button>
+    </div>
+  </header>
+  <div class="mobile-menu" id="mobile-menu" inert>
+    <nav aria-label="Mobile">
+      <ol>
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="academics.html">Academics</a></li>
-        <li><a href="staffs.html">Staffs</a></li>
+        <li><a href="staffs.html">Staff</a></li>
         <li><a href="news.html">News</a></li>
         <li><a href="contact.html">Contact</a></li>
-      </ul>
-      <button class="hamburger" aria-label="Toggle navigation">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </nav>
-  <!-- PAGE HERO -->
-  <div class="page-hero">
-    <h1>About HUMS</h1>
-    <p>Our history, mission, vision, and the values that guide us.</p>
-    <div class="breadcrumb">
-      <a href="index.html">Home</a>
-      <span>›</span>
-      <span>About</span>
+      </ol>
+    </nav>
+    <div class="mobile-menu-foot">
+      <a data-link="phone" href="tel:+2519138827932">+251 913 8827 932</a>
+      <a data-link="email" href="mailto:seyoumshega@gmail.com">seyoumshega@gmail.com</a>
     </div>
   </div>
-  <!-- SECTION 1.1 — OUR HISTORY  -->
-  <section class="section" id="history">
+  <section class="page-hero" aria-labelledby="page-title">
+    <div class="page-hero-media"><img src="media/ms-1280.webp" srcset="media/ms-640.webp 640w, media/ms-1280.webp 1280w" sizes="100vw" width="1280" height="960" alt="The Haramaya University Model School building" fetchpriority="high" decoding="async" data-fallback="MS.jpg"></div>
     <div class="container">
-      <div class="about-history">
-        <div class="about-history-text fade-in">
-          <p style="font-family:'Poppins',sans-serif;font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--gold-dark);margin-bottom:.35rem;">1.1 &nbsp;Our Story</p>
-          <h2 class="section-title" style="text-align:left;">Our History</h2>
-          <div style="width:60px;height:4px;background:var(--gold);border-radius:2px;margin:.6rem 0 1.5rem;"></div>
-          <p data-field="history_text" style="white-space:pre-line;"></p>
-        </div>
-        <div class="about-history-img fade-in">
-          <img data-field="history_image" src="MS.jpg" alt="Haramaya University Model School campus" />
+      <nav aria-label="Breadcrumb"><ol class="breadcrumb"><li><a href="index.html">Home</a></li><li aria-current="page">About</li></ol></nav>
+      <h1 id="page-title">A heritage of <em>learning</em></h1>
+      <p>Our history, mission, vision, and the values that guide us.</p>
+    </div>
+  </section>
+  <nav class="subnav" aria-label="About sections">
+    <div class="container"><ul><li><a href="#history">Our History</a></li><li><a href="#vision-mission">Vision &amp; Mission</a></li><li><a href="#goals">Focus &amp; Goals</a></li><li><a href="#values">Values</a></li><li><a href="#programs">Programs</a></li></ul></div>
+  </nav>
+  <main id="main">
+  <section class="section" id="history" aria-labelledby="history-h">
+    <div class="container history-grid">
+      <div class="history-aside">
+        <span class="eyebrow" data-reveal>Our story</span>
+        <h2 id="history-h" class="display" data-reveal>Our <em>history</em></h2>
+        <figure class="mt-2" data-reveal>
+          <div class="frame"><img data-history-img src="media/ms-1280.webp" srcset="media/ms-640.webp 640w, media/ms-1280.webp 1280w" sizes="(min-width:1000px) 40vw, 100vw" width="1280" height="960" alt="The Haramaya University Model School campus" loading="lazy" decoding="async" data-fallback="MS.jpg"></div>
+          <figcaption class="img-caption">Haramaya University Model School campus</figcaption>
+        </figure>
+      </div>
+      <div>
+        <ol class="timeline" data-timeline>
+          <li class="is-key" data-reveal><span class="when">Founded</span><span class="when big">1955</span><p>Haramaya University Model School was established in 1955 A.D. by Emperor Haile Selassie at Haramaya College of Agriculture.</p></li>
+          <li data-reveal><span class="when">The early years</span><p>Initially, it served the children of American teachers at the college, and the institution gradually expanded to Haramaya University (HU), improving step by step.</p></li>
+          <li data-reveal><span class="when">A lasting commitment</span><p>Since its founding, Haramaya Model School has been dedicated to providing high-quality education in rural areas, focusing on early childhood and primary education.</p></li>
+          <li data-reveal><span class="when">Today</span><p>Currently, it offers education from kindergarten through 12th grade in three languages: Amharic, Oromiffa and English.</p></li>
+        </ol>
+        <div class="history-more" data-history-more data-reveal>
+          <p>The school also strives to support students with an interest in learning, prepare capable students for examinations, and nurture and develop students who are ready for higher education. Its programs include:</p>
+          <ul><li>Nursery and Kindergarten in Amharic and Oromiffa (Pre-primary school)</li><li>Grades 1-6 in Oromiffa and Amharic</li><li>Grades 7-8 in English</li><li>Grades 9-12 in English (Secondary school)</li></ul>
         </div>
       </div>
     </div>
   </section>
-  <!-- SECTION 1.2 — INSTITUTIONAL FRAMEWORK -->
-  <section class="section section-alt" id="mission">
-    <div class="container">
-      <div class="section-title-wrap fade-in">
-        <p style="font-family:'Poppins',sans-serif;font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--gold-dark);margin-bottom:.35rem;">1.2 &nbsp;Institutional Framework</p>
-        <h2 class="section-title">Vision &amp; Mission</h2>
-        <p class="section-subtitle">The principles that inspire every decision we make as an institution.</p>
+
+  <section id="vision-mission" aria-label="Vision and mission">
+    <div class="vm-panel vm-panel--vision">
+      <div class="vm-media"><img src="media/students-1280.webp" srcset="media/students-640.webp 640w, media/students-1280.webp 1280w, media/students-1920.webp 1920w" sizes="(min-width:960px) 50vw, 100vw" width="1280" height="575" alt="HUMS students gathered on campus" loading="lazy" decoding="async" data-fallback="students.jpg"></div>
+      <div class="vm-body" data-reveal>
+        <span class="eyebrow">What we aspire to</span>
+        <h2 class="vm-word">Vision</h2>
+        <p class="vm-statement" data-field="vision_text">To provide quality education that fosters problem-solving and critical thinking among students, making them capable of competing nationwide, and to see the institution as a model.</p>
       </div>
-      <div class="mv-grid">
-        <div class="mv-card fade-in">
-          <img src="students.jpg" alt="Vision" class="mv-card-img" style="object-position: center center;" />
-          <div class="mv-card-body">
-            <h3>
-              <span class="icon">🌟</span>
-              1.2.1 &nbsp;Vision
-            </h3>
-            <p data-field="vision_text"></p>
-          </div>
+    </div>
+    <div class="vm-panel vm-panel--mission vm-panel--flip">
+      <div class="vm-media"><img src="media/top-1280.webp" srcset="media/top-640.webp 640w, media/top-1280.webp 1280w" sizes="(min-width:960px) 50vw, 100vw" width="1280" height="960" alt="HUMS students and staff at a school award ceremony" loading="lazy" decoding="async" data-fallback="top.jpg"></div>
+      <div class="vm-body" data-reveal>
+        <span class="eyebrow">What we do</span>
+        <h2 class="vm-word">Mission</h2>
+        <p class="vm-statement" data-field="mission_text">To deliver quality education to the university and the surrounding community children and to share experiences with nearby schools.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--white" id="goals" aria-labelledby="goals-h">
+    <div class="container">
+      <div class="section-head section-head--split">
+        <div data-reveal><span class="eyebrow">Strategic direction</span><h2 id="goals-h" class="display">Focus areas &amp; <em>goals</em></h2></div>
+        <p class="lead" data-reveal>The strategic priorities and outcomes guiding our institutional growth.</p>
+      </div>
+      <div class="framework">
+        <div class="fw-col" data-reveal>
+          <div class="fw-col-head"><b>01</b> Focus areas</div>
+          <article class="fw-card"><h3>Teaching &amp; learning</h3><p data-field="focus_area_1">Teaching and Learning in the education sector.</p></article>
+          <article class="fw-card"><h3>Governance &amp; management</h3><p data-field="focus_area_2">Good governance and management, including leadership and financial management.</p></article>
         </div>
-        <div class="mv-card fade-in">
-          <img src="top.jpg" alt="Mission" class="mv-card-img" style="object-position: center top;" />
-          <div class="mv-card-body">
-            <h3>
-              <span class="icon">🎯</span>
-              1.2.2 &nbsp;Mission
-            </h3>
-            <p data-field="mission_text"></p>
-          </div>
+        <div class="fw-col" data-reveal style="--d:.1s">
+          <div class="fw-col-head"><b>02</b> Goals</div>
+          <article class="fw-card"><h3>Our goals</h3><p data-field="goals_text">To ensure quality education through the implementation of quality assurance packages and to provide quality education to the university community&#x27;s children, achieving specific objectives.</p></article>
+          <article class="fw-card"><h3>Focused goal</h3><p data-field="focused_goal_1">Enrichment in academic &amp; Governance leadership and management.</p></article>
+        </div>
+        <div class="fw-col" data-reveal style="--d:.2s">
+          <div class="fw-col-head"><b>03</b> Outcome</div>
+          <article class="fw-card fw-card--accent"><h3>Expected outcome</h3><p data-field="expected_outcome">Providing full quality education through careful strategies &amp; procedures so as to achieve quality education &amp; quality results!</p></article>
         </div>
       </div>
     </div>
   </section>
-  <!-- 1.2.3 FOCUS AREAS & GOALS  -->
-  <section class="section" id="goals">
+
+  <section class="section section--ink" id="values" aria-labelledby="values-h">
     <div class="container">
-      <div class="section-title-wrap fade-in">
-        <p style="font-family:'Poppins',sans-serif;font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--gold-dark);margin-bottom:.35rem;">1.2.3 &nbsp;Strategic Direction</p>
-        <h2 class="section-title">Focus Areas &amp; Goals</h2>
-        <p class="section-subtitle">The strategic priorities and outcomes guiding our institutional growth.</p>
+      <div class="section-head section-head--split">
+        <div data-reveal><span class="eyebrow">What we stand for</span><h2 id="values-h" class="display">Our <em>values</em></h2></div>
+        <p class="lead" data-reveal>We embody a culture of motivation and initiative in everything we do.</p>
       </div>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-bottom:2.5rem;" class="fade-in">
-        <div class="program-card">
-          <h3>📘 Focus Area 1 — Teaching &amp; Learning</h3>
-          <p data-field="focus_area_1"></p>
-        </div>
-        <div class="program-card">
-          <h3>🏛️ Focus Area 2 — Governance &amp; Management</h3>
-          <p data-field="focus_area_2"></p>
-        </div>
-      </div>
-      <div class="fade-in" style="background:var(--off-white);border-radius:var(--radius);padding:2.25rem 2.5rem;margin-bottom:2rem;">
-        <h3 style="font-family:'Poppins',sans-serif;font-size:1.1rem;font-weight:700;color:var(--navy);margin-bottom:.75rem;">Our Goals</h3>
-        <p data-field="goals_text" style="color:var(--text-light);line-height:1.85;"></p>
-      </div>
-      <div class="fade-in" style="display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;">
-        <div class="program-card" style="border-left-color:var(--navy);">
-          <h3>🚩 Focused Goal 1</h3>
-          <p data-field="focused_goal_1"></p>
-        </div>
-        <div class="program-card" style="border-left-color:var(--navy);">
-          <h3>✅ Expected Outcome</h3>
-          <p data-field="expected_outcome"></p>
-        </div>
-      </div>
+      <ol class="values-list" data-values><li data-reveal><span>Motivation &amp; Initiative</span></li><li data-reveal><span>Integrity</span></li><li data-reveal><span>Creativity</span></li><li data-reveal><span>Transparency</span></li><li data-reveal><span>Adaptability</span></li></ol>
     </div>
   </section>
-  <!-- 1.2.4 VALUES  -->
-  <section class="section section-alt" id="values">
+
+  <section class="section" id="programs" aria-labelledby="ap-h">
     <div class="container">
-      <div class="section-title-wrap fade-in">
-        <p style="font-family:'Poppins',sans-serif;font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--gold-dark);margin-bottom:.35rem;">1.2.4 &nbsp;What We Stand For</p>
-        <h2 class="section-title">Our Values</h2>
-        <p class="section-subtitle">We embody a culture of motivation and initiative in everything we do.</p>
+      <div class="section-head section-head--split">
+        <div data-reveal><span class="eyebrow">What we offer</span><h2 id="ap-h" class="display">Our <em>programs</em></h2></div>
+        <p class="lead" data-reveal>The programs Haramaya University Model School currently provides, from early childhood care to secondary school.</p>
       </div>
-      <div class="values-grid fade-in" data-field="values_list" style="max-width:780px;margin:0 auto;">
-      </div>
+      <div class="program-rail" data-programs="about"><div class="skeleton " style="min-height:380px" aria-hidden="true"></div><div class="skeleton " style="min-height:380px" aria-hidden="true"></div><div class="skeleton " style="min-height:380px" aria-hidden="true"></div><div class="skeleton " style="min-height:380px" aria-hidden="true"></div></div>
     </div>
   </section>
-  <!-- SECTION 1.3 — LIST OF PROGRAMS  -->
-  <section class="section" id="programs">
-    <div class="container">
-      <div class="section-title-wrap fade-in">
-        <p style="font-family:'Poppins',sans-serif;font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--gold-dark);margin-bottom:.35rem;">1.3 &nbsp;What We Offer</p>
-        <h2 class="section-title">List of Programs</h2>
-        <p class="section-subtitle">Currently the school is providing three to four programs.</p>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div>
+        <a class="footer-brand" href="index.html">
+          <img data-logo src="media/brand/logo-mark.png" width="64" height="64" alt="" loading="lazy">
+          <strong>Haramaya University<br>Model School</strong>
+        </a>
+        <p class="footer-about" data-field="footer_history">A proud affiliate of Haramaya University, HUMS delivers quality education from Daycare through Grade 12 in Amharic, Oromiffa, and English, serving the university and surrounding community for many years.</p>
       </div>
-      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;" class="fade-in" data-programs="about">
+      <div class="footer-col">
+        <h2>Explore</h2>
+        <ul class="footer-links">
+          <li><a href="about.html">About HUMS</a></li>
+          <li><a href="about.html#vision-mission">Vision &amp; Mission</a></li>
+          <li><a href="staffs.html">Our Staff</a></li>
+          <li><a href="news.html">News &amp; Events</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
       </div>
-    </div>
-  </section>
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <div class="footer-brand">
-            <img src="haramayalogo.jpg" alt="HUMS Logo" class="footer-logo" />
-            <div class="footer-brand-text">
-              <strong>Haramaya University Model School</strong>
-            </div>
-          </div>
-          <p class="footer-about-text" data-field="footer_history"></p>
-        </div>
-        <div class="footer-col">
-          <h4>Quick Links</h4>
-          <ul class="footer-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About Us</a></li>
-            <li><a href="academics.html">Academics</a></li>
-            <li><a href="staffs.html">Our Staff</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>Resources</h4>
-          <ul class="footer-links">
-            <li><a href="news.html">News &amp; Events</a></li>
-            <li><a href="contact.html">Contact Us</a></li>
-            <li><a href="about.html#mission">Mission &amp; Vision</a></li>
-            <li><a href="about.html#programs">Programs</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>Contact</h4>
-          <div class="footer-contact-item">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            <span data-field="contact_address"></span>
-          </div>
-          <div class="footer-contact-item">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.85a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            <span data-field="contact_phone"></span>
-          </div>
-          <div class="footer-contact-item">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            <span data-field="contact_email"></span>
-          </div>
-        </div>
+      <div class="footer-col">
+        <h2>Academics</h2>
+        <ul class="footer-links">
+          <li><a href="academics.html#daycare">Daycare</a></li>
+          <li><a href="academics.html#kindergarten">Kindergarten</a></li>
+          <li><a href="academics.html#grades">Grades 1–12</a></li>
+          <li><a href="academics.html#languages">Languages of Instruction</a></li>
+          <li><a href="academics.html#enrolment">Enrolment</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Contact</h2>
+        <address class="footer-contact">
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span class="pre-line" data-field="contact_address">Haramaya University Campus,
+Haramaya, Oromia, Ethiopia</span></div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><a data-link="phone" href="tel:+2519138827932">+251 913 8827 932</a></div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg><a data-link="email" href="mailto:seyoumshega@gmail.com">seyoumshega@gmail.com</a></div>
+        </address>
       </div>
     </div>
-    <div class="footer-bottom">
-      <p>© <span id="copyright-year"></span> Haramaya University Model School. All rights reserved.</p>
+    <div class="container footer-bottom">
+      <p>© <span data-year>2026</span> Haramaya University Model School. All rights reserved.</p>
+      <p>An affiliate of Haramaya University · Haramaya, Oromia, Ethiopia</p>
     </div>
   </footer>
-  <script src="script.js"></script>
 </body>
 </html>

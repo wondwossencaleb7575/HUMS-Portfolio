@@ -1,0 +1,13 @@
+{
+  "name": "Haramaya University Model School",
+  "short_name": "HUMS",
+  "description": "Haramaya University Model School — Daycare through Grade 12.",
+  "start_url": "/index.html",
+  "display": "browser",
+  "background_color": "#f7f4ed",
+  "theme_color": "#0b1a2c",
+  "icons": [
+    { "src": "/media/brand/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/media/brand/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
