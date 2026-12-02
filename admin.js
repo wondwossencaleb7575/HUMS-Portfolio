@@ -38,8 +38,10 @@
   const MEDIA_LC = {};
   Object.keys(MEDIA).forEach(k => { MEDIA_LC[k.toLowerCase()] = k; });
   /** Small preview URL: optimized local rendition when available. */
+  const IMAGE_ALIASES = { 'seyoum.jpg': 'seyoum-shega.jpg' };   // same as script.js
   function thumbUrl(url) {
-    const u = safeUrl(url);
+    const raw = safeUrl(url);
+    const u = IMAGE_ALIASES[raw.toLowerCase()] || raw;
     if (!u || /^https?:/i.test(u)) return u;
     const key = MEDIA_LC[u.toLowerCase()];
     return key ? `media/${key.replace(/\.[^.]+$/, '').toLowerCase()}-640.webp` : u;

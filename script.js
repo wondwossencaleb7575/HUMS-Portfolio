@@ -62,9 +62,13 @@
   const MEDIA_LC = {};
   Object.keys(MEDIA).forEach(k => { MEDIA_LC[k.toLowerCase()] = MEDIA[k]; });
 
+  /** Photos that were replaced by a better-framed version: old filename → new file. */
+  const IMAGE_ALIASES = { 'seyoum.jpg': 'seyoum-shega.jpg' };
+
   /** Returns { src, srcset, w, h } using optimized WebP renditions when they exist. */
   function imageSources(url) {
-    const src = safeUrl(url);
+    const raw = safeUrl(url);
+    const src = IMAGE_ALIASES[raw.toLowerCase()] || raw;
     if (!src) return null;
     if (/^https?:/i.test(src)) return { src, srcset: '', fallback: src };
     const name = src.split('/').pop().split('?')[0];
@@ -748,34 +752,19 @@
       all = rows.filter(p => hasFlag ? p.is_visible !== false : !LEGACY_HIDDEN.some(x => String(p.name).startsWith(x)));
 
       const directorates = all.filter(p => p.category === 'Directorates');
-      const lead = directorates.find(p => /^school director$/i.test(String(p.role).trim())) || null;
       const groups = [
-        { id: 'directorates', title: 'Directorates', text: 'The executive leadership team guiding HUMS toward academic excellence.', people: directorates.filter(p => p !== lead) },
+        { id: 'directorates', title: 'Directorates', text: 'The executive leadership team guiding HUMS toward academic excellence.', people: directorates, five: true },
         { id: 'unit-leaders', round: true, title: 'Unit Leaders', text: 'The unit leaders who coordinate day-to-day academic and administrative operations.', people: all.filter(p => p.category === 'School Management' && /^unit leader$/i.test(String(p.role).trim())) },
         { id: 'department-heads', round: true, title: 'Department Heads', text: 'Subject specialists leading curriculum delivery and academic excellence across all departments.', people: all.filter(p => p.category === 'School Management' && !/^unit leader$/i.test(String(p.role).trim())) },
       ];
 
-      const leadEl = $('[data-staff-lead]');
-      if (leadEl) {
-        leadEl.hidden = !lead;
-        if (lead) {
-          leadEl.innerHTML = `
-            <div class="frame" data-initials="${esc(initials(lead.name))}" data-reveal="clip">${imgTag(lead.image_url, { alt: `Portrait of ${lead.name}`, sizes: '(min-width:900px) 32vw, 90vw' })}</div>
-            <div data-reveal>
-              <span class="eyebrow">Leadership</span>
-              <h3>${esc(lead.name)}</h3>
-              <p class="role">${esc(lead.role)}</p>
-              <p class="mt-2"><a class="link-arrow" href="index.html#director">Read the Director’s welcome ${ARROW}</a></p>
-            </div>`;
-        }
-      }
       root.innerHTML = groups.filter(g => g.people.length).map(g => `
         <section class="staff-group" id="${g.id}" aria-labelledby="${g.id}-h">
           <div class="staff-group-head">
             <h2 id="${g.id}-h">${esc(g.title)} <span class="count-pill">${g.people.length}</span></h2>
             <p>${esc(g.text)}</p>
           </div>
-          <ul class="staff-grid${g.round ? ' staff-grid--round' : ''}">${g.people.map((p, i) => card(p, i, g.round)).join('')}</ul>
+          <ul class="staff-grid${g.round ? ' staff-grid--round' : ''}${g.five ? ' staff-grid--five' : ''}">${g.people.map((p, i) => card(p, i, g.round)).join('')}</ul>
         </section>`).join('') || '<p class="empty-state">No staff have been published yet.</p>';
       scanReveals(document);
       applyFilter();
@@ -787,8 +776,6 @@
       let shown = 0;
       $$('.staff-card').forEach((c) => { const ok = !q || c.dataset.search.includes(q); c.hidden = !ok; if (ok) { shown++; c.classList.add('is-in'); } });
       $$('.staff-group').forEach((g) => { g.hidden = !$$('.staff-card', g).some(c => !c.hidden); });
-      const leadEl = $('[data-staff-lead]');
-      if (leadEl && q) leadEl.hidden = true; else if (leadEl && leadEl.innerHTML.trim()) leadEl.hidden = false;
       if (note) note.textContent = q ? (shown ? `${shown} ${shown === 1 ? 'person matches' : 'people match'} “${input.value.trim()}”.` : `No one matches “${input.value.trim()}”.`) : '';
     }
     input && input.addEventListener('input', applyFilter);

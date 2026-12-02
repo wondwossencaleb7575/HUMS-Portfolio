@@ -684,6 +684,9 @@ body.menu-open { overflow: hidden; }
 .staff-card:hover .frame img { transform: scale(1.04); filter: saturate(1.05); }
 .staff-card h3 { font-size: 1.15rem; margin-top: 1rem; line-height: 1.25; }
 .staff-card p { font-size: .88rem; color: var(--muted); margin-top: .3rem; line-height: 1.45; }
+/* Directorates: five across on wide screens so the Director and the four vice directors share one row */
+@media (min-width: 1100px) { .staff-grid--five { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 2.5rem 1.25rem; } }
+
 /* Round profile photos (Unit Leaders, Department Heads). Directorates keep the 4:5 portrait. */
 .staff-grid--round { gap: 2.5rem 1rem; }
 @media (min-width: 700px) { .staff-grid--round { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
