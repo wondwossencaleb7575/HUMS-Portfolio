@@ -167,7 +167,7 @@ insert into site_content (key, value) values
   ('director_welcome_text', 'It is with great pride that I welcome you to Haramaya University Model School, a heritage of academic distinction spanning for many years. It is Founded within the walls of Haramaya University itself, our school has grown hand in hand with one of Ethiopia''s most respected centres of higher learning. We hold ourselves to the highest standards of academic excellence, while nurturing the leaders, thinkers, and innovators our nation will need tomorrow.'),
   ('director_name', 'Mr. Seyoum Shega'),
   ('director_title', 'School Director, Haramaya University Model School'),
-  ('director_photo', 'seyoum.jpg'),
+  ('director_photo', 'seyoum-shega.jpg'),
   ('contact_phone', '+251 913 8827 932'),
   ('contact_email', 'seyoumshega@gmail.com'),
   ('contact_address', 'Haramaya University Campus, Haramaya, Oromia, Ethiopia'),
@@ -229,7 +229,7 @@ create policy "Admins can write staff"
   using ((select public.is_admin()))
   with check ((select public.is_admin()));
 insert into staff (name, role, category, image_url, sort_order) values
-  ('Mr. Seyoum Shega', 'School Director', 'Directorates', 'seyoum.jpg', 1),
+  ('Mr. Seyoum Shega', 'School Director', 'Directorates', 'seyoum-shega.jpg', 1),
   ('Mrs. Bayush Getahun', 'KG Vice Director & Daycare Coordinator', 'Directorates', 'bayush.jpg', 2),
   ('Abdi Jemal Ousman', 'Vice Director — Primary School (1–8)', 'Directorates', 'abdi.jpg', 3),
   ('Abdurahman Hassen', 'Vice Director — Primary School (1–8)', 'Directorates', 'abdro.jpg', 4),

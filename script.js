@@ -76,13 +76,28 @@
     return { src: `media/${stem}-${mid}.webp`, srcset, fallback: src, w: 1280, h: Math.round(1280 / m.r) };
   }
 
-  function imgTag(url, { alt = '', sizes = '100vw', eager = false, cls = '' } = {}) {
+  /** For round portraits: zoom in on the person's face using the focal point stored in media/manifest.js. */
+  function faceCropStyle(url) {
+    const u = safeUrl(url);
+    if (!u || /^https?:/i.test(u)) return '';
+    const m = MEDIA_LC[u.split('/').pop().toLowerCase()];
+    if (!m || !m.f) return '';
+    const [cx, cy, fh] = m.f; const r = m.r;
+    const clamp = (v, lo, hi) => Math.min(Math.max(v, lo), hi);
+    const side = Math.min(1, r, fh / 0.36);             // face fills ~36% of the circle
+    const x = clamp(cx * r, side / 2, r - side / 2);
+    const y = clamp(cy + 0.12 * side, side / 2, 1 - side / 2);  // eyes a little above centre
+    const pct = n => (n * 100).toFixed(2) + '%';
+    return `position:absolute;max-width:none;object-fit:fill;width:${pct(r / side)};height:${pct(1 / side)};left:${pct(-(x - side / 2) / side)};top:${pct(-(y - side / 2) / side)}`;
+  }
+
+  function imgTag(url, { alt = '', sizes = '100vw', eager = false, cls = '', style = '' } = {}) {
     const s = imageSources(url);
     if (!s) return '';
     return `<img src="${esc(s.src)}"${s.srcset ? ` srcset="${esc(s.srcset)}" sizes="${esc(sizes)}"` : ''}`
       + `${s.w ? ` width="${s.w}" height="${s.h}"` : ''} alt="${esc(alt)}"`
       + `${eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async"`
-      + ` data-fallback="${esc(s.fallback)}"${cls ? ` class="${esc(cls)}"` : ''}>`;
+      + ` data-fallback="${esc(s.fallback)}"${cls ? ` class="${esc(cls)}"` : ''}${style ? ` style="${esc(style)}"` : ''}>`;
   }
 
   /** Point an existing <img> at a new image (keeps its sizes attribute). */
@@ -713,9 +728,11 @@
     const LEGACY_IMAGES = { 'unkown.jpg': 'bontu.jpg' };  // old filename typo, fixed by the migration
     const initials = n => String(n || '?').replace(/^(mr|mrs|ms|dr|w\/ro|ato)\.?\s+/i, '').split(/\s+/).filter(Boolean).slice(0, 2).map(w => w[0]).join('').toUpperCase();
 
-    const card = (p, i) => `
+    const card = (p, i, round = false) => `
       <li class="staff-card" data-reveal style="--d:${(i % 4 * 0.06).toFixed(2)}s" data-search="${esc((p.name + ' ' + p.role).toLowerCase())}">
-        <div class="frame" data-initials="${esc(initials(p.name))}">${imgTag(LEGACY_IMAGES[p.image_url] || p.image_url, { alt: `Portrait of ${p.name}`, sizes: '(min-width:1100px) 22vw, (min-width:700px) 30vw, 46vw' }) || `<span class="staff-initials" aria-hidden="true">${esc(initials(p.name))}</span>`}</div>
+        <div class="frame" data-initials="${esc(initials(p.name))}">${imgTag(LEGACY_IMAGES[p.image_url] || p.image_url, round
+          ? { alt: `Portrait of ${p.name}`, sizes: '640px', style: faceCropStyle(LEGACY_IMAGES[p.image_url] || p.image_url) }
+          : { alt: `Portrait of ${p.name}`, sizes: '(min-width:1100px) 22vw, (min-width:700px) 30vw, 46vw' }) || `<span class="staff-initials" aria-hidden="true">${esc(initials(p.name))}</span>`}</div>
         <h3>${esc(p.name)}</h3>
         <p>${esc(p.role)}</p>
       </li>`;
@@ -734,8 +751,8 @@
       const lead = directorates.find(p => /^school director$/i.test(String(p.role).trim())) || null;
       const groups = [
         { id: 'directorates', title: 'Directorates', text: 'The executive leadership team guiding HUMS toward academic excellence.', people: directorates.filter(p => p !== lead) },
-        { id: 'unit-leaders', title: 'Unit Leaders', text: 'The unit leaders who coordinate day-to-day academic and administrative operations.', people: all.filter(p => p.category === 'School Management' && /^unit leader$/i.test(String(p.role).trim())) },
-        { id: 'department-heads', title: 'Department Heads', text: 'Subject specialists leading curriculum delivery and academic excellence across all departments.', people: all.filter(p => p.category === 'School Management' && !/^unit leader$/i.test(String(p.role).trim())) },
+        { id: 'unit-leaders', round: true, title: 'Unit Leaders', text: 'The unit leaders who coordinate day-to-day academic and administrative operations.', people: all.filter(p => p.category === 'School Management' && /^unit leader$/i.test(String(p.role).trim())) },
+        { id: 'department-heads', round: true, title: 'Department Heads', text: 'Subject specialists leading curriculum delivery and academic excellence across all departments.', people: all.filter(p => p.category === 'School Management' && !/^unit leader$/i.test(String(p.role).trim())) },
       ];
 
       const leadEl = $('[data-staff-lead]');
@@ -758,7 +775,7 @@
             <h2 id="${g.id}-h">${esc(g.title)} <span class="count-pill">${g.people.length}</span></h2>
             <p>${esc(g.text)}</p>
           </div>
-          <ul class="staff-grid">${g.people.map(card).join('')}</ul>
+          <ul class="staff-grid${g.round ? ' staff-grid--round' : ''}">${g.people.map((p, i) => card(p, i, g.round)).join('')}</ul>
         </section>`).join('') || '<p class="empty-state">No staff have been published yet.</p>';
       scanReveals(document);
       applyFilter();

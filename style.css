@@ -684,6 +684,20 @@ body.menu-open { overflow: hidden; }
 .staff-card:hover .frame img { transform: scale(1.04); filter: saturate(1.05); }
 .staff-card h3 { font-size: 1.15rem; margin-top: 1rem; line-height: 1.25; }
 .staff-card p { font-size: .88rem; color: var(--muted); margin-top: .3rem; line-height: 1.45; }
+/* Round profile photos (Unit Leaders, Department Heads). Directorates keep the 4:5 portrait. */
+.staff-grid--round { gap: 2.5rem 1rem; }
+@media (min-width: 700px) { .staff-grid--round { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 1100px) { .staff-grid--round { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 3rem 1.5rem; } }
+.staff-grid--round .staff-card { text-align: center; }
+.staff-grid--round .staff-card .frame {
+  aspect-ratio: 1; width: min(100%, 196px); margin-inline: auto; border-radius: 50%; isolation: isolate;
+  box-shadow: 0 0 0 4px var(--paper), 0 0 0 5.5px var(--gold);
+  transition: box-shadow .35s var(--ease);
+}
+.staff-grid--round .staff-card:hover .frame { box-shadow: 0 0 0 4px var(--paper), 0 0 0 5.5px var(--navy); }
+.staff-grid--round .staff-card .frame img { object-position: 50% 28%; }
+.staff-grid--round .staff-card h3 { margin-top: 1.25rem; }
+.staff-grid--round .staff-initials { border-radius: 50%; font-size: 2.4rem; }
 .staff-initials { position: absolute; inset: 0; display: grid; place-items: center; font-family: var(--font-display); font-size: 3rem; color: var(--navy); background: linear-gradient(160deg, var(--paper-2), #e2d9c5); }
 .staff-tools { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; justify-content: space-between; margin-bottom: 2.5rem; }
 .staff-group + .staff-group { margin-top: clamp(4rem, 3rem + 3vw, 6rem); }
