@@ -43,6 +43,8 @@ administrator-only write rules, `staff.is_visible`, `program_lists.image_url`, f
 new editable text entries (pre-filled with the text the site already shows), and
 fixes Bontu Tesfaye's photo filename (`unkown.jpg` → `bontu.jpg`).
 
+If the site shows no data and the browser console says *permission denied for table …*, the project was created after Supabase stopped granting table access automatically: run **`supabase_grants_fix.sql`** (already included in `schema.sql` and the migration).
+
 The new site also works **before** the migration is run (tested): the dashboard
 shows a notice, and the contact form tells visitors to email or phone instead.
 

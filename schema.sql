@@ -585,3 +585,32 @@ begin
     using (bucket_id = 'site-media' and (select public.is_admin()));
 end
 $storage$;
+
+-- ─────────────────────────────────────────────────────────────────────────────
+--  7. API ACCESS GRANTS — newer Supabase projects no longer grant the website's
+--     public key access to new tables automatically. Row Level Security above
+--     still decides what each person may do. (Same as supabase_grants_fix.sql.)
+-- ─────────────────────────────────────────────────────────────────────────────
+grant usage on schema public to anon, authenticated;
+
+-- Public website content: everyone may read; writes are limited to admins by RLS.
+grant select on public.site_content, public.news, public.staff,
+                public.academic_metrics, public.program_lists, public.galleries
+  to anon, authenticated;
+grant insert, update, delete on public.site_content, public.news, public.staff,
+                public.academic_metrics, public.program_lists, public.galleries
+  to authenticated;
+grant usage, select on all sequences in schema public to authenticated;
+
+-- Private tables: no visitor access at all; admins only (enforced by RLS).
+revoke all on public.admins, public.contact_messages, public.audit_log from anon;
+grant select, update, delete on public.admins           to authenticated;
+grant select, update, delete on public.contact_messages to authenticated;
+grant select                 on public.audit_log        to authenticated;
+
+-- Functions used by the security rules and the website.
+grant execute on function public.is_admin()       to anon, authenticated;
+grant execute on function public.is_super_admin() to anon, authenticated;
+grant execute on function public.list_admins()                         to authenticated;
+grant execute on function public.add_admin_by_email(text, text, text)  to authenticated;
+grant execute on function public.submit_contact_message(text, text, text, text, text) to anon, authenticated;
