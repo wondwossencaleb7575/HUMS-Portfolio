@@ -238,7 +238,7 @@
         entries.forEach((en) => {
           if (en.isIntersecting) { activate(en.target); revealObserver.unobserve(en.target); }
         });
-      }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+      }, { rootMargin: '0px 0px 6% 0px', threshold: 0.01 });
     }
     els.forEach(el => revealObserver.observe(el));
   }
@@ -253,7 +253,7 @@
     el.dataset.counted = '1';
     const target = Number(el.dataset.count) || 0;
     if (REDUCED || target < 10) { el.textContent = NUM.format(target); return; }
-    const dur = 1600; const t0 = performance.now();
+    const dur = 1100; const t0 = performance.now();
     const tick = (now) => {
       const p = Math.min(1, (now - t0) / dur);
       const eased = 1 - Math.pow(1 - p, 4);
@@ -279,7 +279,13 @@
       lastY = y;
     };
     onScroll();
-    window.addEventListener('scroll', onScroll, { passive: true });
+    // At most one header update per frame
+    let ticking = false;
+    window.addEventListener('scroll', () => {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(() => { ticking = false; onScroll(); });
+    }, { passive: true });
 
     // Mobile menu
     const toggle = $('.menu-toggle');
@@ -322,7 +328,12 @@
         if (en.isIntersecting) {
           links.forEach(l => l.classList.remove('is-active'));
           const a = map.get(en.target);
-          if (a) { a.classList.add('is-active'); a.scrollIntoView({ block: 'nearest', inline: 'center', behavior: REDUCED ? 'auto' : 'smooth' }); }
+          if (a) {
+            a.classList.add('is-active');
+            // Scroll only the menu strip sideways, never the page itself
+            const strip = a.closest('ul');
+            if (strip && strip.scrollWidth > strip.clientWidth) strip.scrollTo({ left: a.offsetLeft - (strip.clientWidth - a.offsetWidth) / 2, behavior: REDUCED ? 'auto' : 'smooth' });
+          }
         }
       });
     }, { rootMargin: '-45% 0px -50% 0px' });
