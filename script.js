@@ -886,6 +886,11 @@
       setMeta('meta[name="description"]', 'content', desc);
       setMeta('meta[property="og:title"]', 'content', n.title);
       setMeta('meta[property="og:description"]', 'content', desc);
+      const pageUrl = `https://hu-model-school.buildwitheagle.com.et/article.html?id=${encodeURIComponent(n.id)}`;
+      let canon = $('link[rel="canonical"]');
+      if (!canon) { canon = document.createElement('link'); canon.rel = 'canonical'; document.head.append(canon); }
+      canon.href = pageUrl;
+      setMeta('meta[property="og:url"]', 'content', pageUrl);
       const newer = rows[i - 1]; const older = rows[i + 1];
       const paras = String(n.description || '').split(/\n{1,}/).map(p => p.trim()).filter(Boolean);
       root.innerHTML = `
