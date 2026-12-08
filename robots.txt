@@ -5,5 +5,4 @@ Disallow: /admin.html
 Disallow: /admin.js
 Disallow: /admin.css
 
-# Once the public domain is known, uncomment and edit (see UPGRADE_NOTES.md):
-# Sitemap: https://YOUR-DOMAIN/sitemap.xml
+Sitemap: https://hu-model-school.buildwitheagle.com.et/sitemap.xml

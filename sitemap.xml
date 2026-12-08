@@ -1,11 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- EDIT BEFORE DEPLOYING: replace https://YOUR-DOMAIN with the school's real website address
-     (search engines require full addresses). See UPGRADE_NOTES.md. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://YOUR-DOMAIN/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://YOUR-DOMAIN/about.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://YOUR-DOMAIN/academics.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://YOUR-DOMAIN/staffs.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://YOUR-DOMAIN/news.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://YOUR-DOMAIN/contact.html</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://hu-model-school.buildwitheagle.com.et/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://hu-model-school.buildwitheagle.com.et/about.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://hu-model-school.buildwitheagle.com.et/academics.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://hu-model-school.buildwitheagle.com.et/staffs.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://hu-model-school.buildwitheagle.com.et/news.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://hu-model-school.buildwitheagle.com.et/contact.html</loc><lastmod>2026-12-02</lastmod></url>
+
+  <!-- News articles -->
+  <url><loc>https://hu-model-school.buildwitheagle.com.et/article.html?id=1</loc><lastmod>2026-06-15</lastmod></url>
+  <url><loc>https://hu-model-school.buildwitheagle.com.et/article.html?id=2</loc><lastmod>2026-05-19</lastmod></url>
+  <url><loc>https://hu-model-school.buildwitheagle.com.et/article.html?id=3</loc><lastmod>2026-05-15</lastmod></url>
+  <url><loc>https://hu-model-school.buildwitheagle.com.et/article.html?id=4</loc><lastmod>2026-05-08</lastmod></url>
+  <url><loc>https://hu-model-school.buildwitheagle.com.et/article.html?id=5</loc><lastmod>2026-05-08</lastmod></url>
 </urlset>

@@ -57,8 +57,8 @@ shows a notice, and the contact form tells visitors to email or phone instead.
   made *every* login that existed at the time an administrator.
 
 ### 1.5 Set the website address (once the domain is known)
-- `sitemap.xml`: replace `https://YOUR-DOMAIN`.
-- `robots.txt`: uncomment the `Sitemap:` line.
+- `sitemap.xml`: done for https://hu-model-school.buildwitheagle.com.et. When you publish a new news article, add a `<url>` line for `article.html?id=N` (and update `news.html`'s `<lastmod>`).
+- `robots.txt`: done — points search engines at the sitemap.
 - Social-share previews work best with absolute addresses: in each page's `<head>`,
   change `content="media/brand/og-image.jpg"` to the full address.
 
